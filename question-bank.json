@@ -1,0 +1,200 @@
+[
+  {
+    "id": "q01",
+    "chapter": "个人区域",
+    "text": "你回到自己的个人区域，墙上多出一张合照。照片里的人都认识你，只有你不记得他们。你会？",
+    "options": [
+      {"id": "A", "text": "触碰照片，让那段陌生记忆完整播放。", "scores": {"dream_gate_affinity": 1, "sacrifice_risk": 2}},
+      {"id": "B", "text": "核对光线、日期与自己的情绪反应，确认它是否属于我。", "scores": {"self_verification": 2, "rule_naming": 1}},
+      {"id": "C", "text": "把照片移到边界外，在弄清来源前不让它成为区域的一部分。", "scores": {"personal_domain_stability": 2, "sacrifice_risk": -2}},
+      {"id": "D", "text": "留下照片，但给它钉上一块写着“尚未证实”的牌子。", "scores": {"rule_naming": 2, "personal_domain_stability": 1}}
+    ]
+  },
+  {
+    "id": "q02",
+    "chapter": "个人区域",
+    "text": "你醒来时，个人区域里的房间顺序被人改过，所有物品却都还在。你首先会？",
+    "options": [
+      {"id": "A", "text": "按记忆把房间一间间复原。", "scores": {"personal_domain_stability": 2, "self_verification": 1}},
+      {"id": "B", "text": "观察新的排列想让我走向哪里。", "scores": {"observer_director_tendency": 2, "public_belief_sensitivity": 1}},
+      {"id": "C", "text": "宣布一条新规则：未经命名的房间不得移动。", "scores": {"rule_naming": 2, "personal_domain_stability": 1}},
+      {"id": "D", "text": "顺着新路线走，也许改变来自另一个版本的我。", "scores": {"sacrifice_risk": 2, "dream_gate_affinity": 1}}
+    ]
+  },
+  {
+    "id": "q03",
+    "chapter": "个人区域",
+    "text": "区域深处传来一个与你相同的声音，反复说：“只要承认我，你就不必再痛苦。”你会？",
+    "options": [
+      {"id": "A", "text": "回答它几个只有此刻的我才能回答的问题。", "scores": {"self_verification": 2, "personal_domain_stability": 1}},
+      {"id": "B", "text": "给声音命名，记录它每次出现的条件。", "scores": {"rule_naming": 2, "observer_director_tendency": 1}},
+      {"id": "C", "text": "暂时允许它借用我的声音，听它把话说完。", "scores": {"sacrifice_risk": 2, "public_belief_sensitivity": 1}},
+      {"id": "D", "text": "让区域里的所有门同时关闭，先切断回声。", "scores": {"personal_domain_stability": 2, "sacrifice_risk": -2}}
+    ]
+  },
+  {
+    "id": "q04",
+    "chapter": "公共区域",
+    "text": "一则怪谈正在城市扩散：午夜听见三次敲门的人会失去名字。你准备？",
+    "options": [
+      {"id": "A", "text": "追踪最早的帖子和第一次转述，找出传播起点。", "scores": {"rule_naming": 2, "public_belief_sensitivity": 1}},
+      {"id": "B", "text": "收集“失去名字”的人之间共享的恐惧。", "scores": {"public_belief_sensitivity": 2, "dream_gate_affinity": 1}},
+      {"id": "C", "text": "劝所有人停止转发，并建立一片隔离区。", "scores": {"personal_domain_stability": 2, "sacrifice_risk": -1}},
+      {"id": "D", "text": "在午夜等候敲门，亲自确认规则是否成立。", "scores": {"dream_gate_affinity": 2, "sacrifice_risk": 2}}
+    ]
+  },
+  {
+    "id": "q05",
+    "chapter": "公共区域",
+    "text": "一群人把“正义”塑造成会自动审判异见者的巨像。你认为最有效的处理方式是？",
+    "options": [
+      {"id": "A", "text": "公开巨像形成的规则，让所有人看见它如何偷换了“正义”。", "scores": {"rule_naming": 2, "self_verification": 1}},
+      {"id": "B", "text": "进入人群的共同记忆，找回他们最初想保护的东西。", "scores": {"public_belief_sensitivity": 2, "observer_director_tendency": 1}},
+      {"id": "C", "text": "切断自己与人群的共鸣，守住未被审判定义的自我。", "scores": {"personal_domain_stability": 2, "sacrifice_risk": -2}},
+      {"id": "D", "text": "借用巨像的威望反向号召人群，即使自己也会受它影响。", "scores": {"observer_director_tendency": 2, "sacrifice_risk": 2}}
+    ]
+  },
+  {
+    "id": "q06",
+    "chapter": "公共区域",
+    "text": "网络上突然流行一段“看完就会被它记住”的视频，公共区域里已出现模糊轮廓。你会？",
+    "options": [
+      {"id": "A", "text": "分析视频中哪些符号承担了传播和塑形作用。", "scores": {"rule_naming": 2, "observer_director_tendency": 1}},
+      {"id": "B", "text": "倾听轮廓吸收了哪些观众情绪。", "scores": {"public_belief_sensitivity": 2, "dream_gate_affinity": 1}},
+      {"id": "C", "text": "制作一个新的叙事，让人们不再把它理解成怪物。", "scores": {"observer_director_tendency": 2, "public_belief_sensitivity": 1}},
+      {"id": "D", "text": "完整观看原片，以自己的个人区域作为诱饵锁定它。", "scores": {"sacrifice_risk": 2, "self_verification": -1}}
+    ]
+  },
+  {
+    "id": "q07",
+    "chapter": "梦门",
+    "text": "你连续三夜梦见同一座欧式圆顶建筑。第四夜，正门打开，门后有人叫你的名字。你会？",
+    "options": [
+      {"id": "A", "text": "立刻进入；重复出现的门不会无缘无故打开。", "scores": {"dream_gate_affinity": 2, "sacrifice_risk": 2}},
+      {"id": "B", "text": "先寻找出口、时间规律和门内外的差异。", "scores": {"rule_naming": 2, "self_verification": 1}},
+      {"id": "C", "text": "在门外留下一个只属于我的记忆锚点，再进去。", "scores": {"dream_gate_affinity": 1, "personal_domain_stability": 2}},
+      {"id": "D", "text": "醒来，把建筑画下来，与其他人的梦境记录比对。", "scores": {"public_belief_sensitivity": 2, "observer_director_tendency": 1}}
+    ]
+  },
+  {
+    "id": "q08",
+    "chapter": "梦门",
+    "text": "公共区域里有一条你看不见的路。同行者说，只有真正理解“被遗弃”的人才能获得 access key。你会？",
+    "options": [
+      {"id": "A", "text": "不伪造经历，承认自己暂时没有进入资格。", "scores": {"self_verification": 2, "personal_domain_stability": 1}},
+      {"id": "B", "text": "请同行者描述那条路，建立可验证的规则地图。", "scores": {"rule_naming": 2, "observer_director_tendency": 1}},
+      {"id": "C", "text": "尝试与区域里的被遗弃感共鸣，借它看见道路。", "scores": {"public_belief_sensitivity": 2, "sacrifice_risk": 1}},
+      {"id": "D", "text": "让个人区域暂时模拟一段被遗弃的人生。", "scores": {"dream_gate_affinity": 2, "sacrifice_risk": 2}}
+    ]
+  },
+  {
+    "id": "q09",
+    "chapter": "梦门",
+    "text": "你进入深层梦后，出口开始消失。远处有一列不知去向的公共列车，身后则是正在崩塌的来路。你会？",
+    "options": [
+      {"id": "A", "text": "登上列车，相信梦会把我送到需要抵达的地方。", "scores": {"dream_gate_affinity": 2, "sacrifice_risk": 1}},
+      {"id": "B", "text": "用自己的名字、选择和一段真实记忆重新固定出口。", "scores": {"personal_domain_stability": 2, "self_verification": 2}},
+      {"id": "C", "text": "观察列车乘客，判断它由哪一种公共信念驱动。", "scores": {"public_belief_sensitivity": 2, "observer_director_tendency": 1}},
+      {"id": "D", "text": "给“出口消失”命名并测试它的触发条件。", "scores": {"rule_naming": 2, "self_verification": 1}}
+    ]
+  },
+  {
+    "id": "q10",
+    "chapter": "他人区域",
+    "text": "你误入朋友的个人区域，发现他正反复经历人生中最糟糕的一天。你会？",
+    "options": [
+      {"id": "A", "text": "不惊动他，先看清循环如何首尾相接。", "scores": {"observer_director_tendency": 2, "rule_naming": 1}},
+      {"id": "B", "text": "直接叫出他的名字，提醒他这里不是全部现实。", "scores": {"self_verification": 2, "personal_domain_stability": 1}},
+      {"id": "C", "text": "改变场景中的一个小细节，让他自己察觉循环。", "scores": {"observer_director_tendency": 2, "public_belief_sensitivity": 1}},
+      {"id": "D", "text": "进入那一天最痛苦的节点，与他共同承受一次。", "scores": {"public_belief_sensitivity": 2, "sacrifice_risk": 2}}
+    ]
+  },
+  {
+    "id": "q11",
+    "chapter": "他人区域",
+    "text": "一只由许多受欺凌者的恐惧与愤怒融合成的共鸣鬼，正在追杀施暴者。你会？",
+    "options": [
+      {"id": "A", "text": "辨认组成它的情绪，让不同残响重新分离。", "scores": {"public_belief_sensitivity": 2, "rule_naming": 2}},
+      {"id": "B", "text": "为它划定边界：允许它作证，但不允许它审判。", "scores": {"personal_domain_stability": 2, "rule_naming": 1}},
+      {"id": "C", "text": "重演事件，却把沉默的旁观者改成愿意行动的人。", "scores": {"observer_director_tendency": 2, "public_belief_sensitivity": 1}},
+      {"id": "D", "text": "让它暂时进入我的区域，借我的声音说完所有控诉。", "scores": {"sacrifice_risk": 2, "self_verification": -1}}
+    ]
+  },
+  {
+    "id": "q12",
+    "chapter": "他人区域",
+    "text": "一群朋友邀请你加入他们共同维护的蜂巢区域。那里温暖、安全，但每个人都要公开一段私人记忆。你会？",
+    "options": [
+      {"id": "A", "text": "加入，并挑选一段我愿意主动分享的记忆。", "scores": {"public_belief_sensitivity": 1, "self_verification": 2}},
+      {"id": "B", "text": "先研究退出机制以及共同规则由谁修改。", "scores": {"rule_naming": 2, "personal_domain_stability": 1}},
+      {"id": "C", "text": "拒绝。安全不应以开放个人区域为前提。", "scores": {"personal_domain_stability": 2, "sacrifice_risk": -2}},
+      {"id": "D", "text": "完全开放，让所有成员替我保管自我。", "scores": {"sacrifice_risk": 2, "personal_domain_stability": -1}}
+    ]
+  },
+  {
+    "id": "q13",
+    "chapter": "替身与献祭",
+    "text": "一个替身拥有你全部的记忆、习惯和关系，并坚信自己才是真正的你。你会用什么区分彼此？",
+    "options": [
+      {"id": "A", "text": "不是靠旧记忆，而是看我们此刻各自做出的选择。", "scores": {"self_verification": 2, "personal_domain_stability": 1}},
+      {"id": "B", "text": "设计无法仅靠记忆通过的规则测试。", "scores": {"rule_naming": 2, "self_verification": 1}},
+      {"id": "C", "text": "观察他如何安排自己的故事；复制也会留下导演痕迹。", "scores": {"observer_director_tendency": 2, "rule_naming": 1}},
+      {"id": "D", "text": "不急着区分。只要关系仍承认我们，也许可以共享身份。", "scores": {"sacrifice_risk": 2, "public_belief_sensitivity": 1}}
+    ]
+  },
+  {
+    "id": "q14",
+    "chapter": "替身与献祭",
+    "text": "所有人都开始相信替身才是你，公共区域中的道路也逐渐只对他开放。你会？",
+    "options": [
+      {"id": "A", "text": "重新讲述自己的经历，争取他人的承认。", "scores": {"public_belief_sensitivity": 2, "observer_director_tendency": 1}},
+      {"id": "B", "text": "回到个人区域，确认即使无人承认我仍愿维护什么。", "scores": {"personal_domain_stability": 2, "self_verification": 2}},
+      {"id": "C", "text": "找出“承认会生成权限”的机制并绕开它。", "scores": {"rule_naming": 2, "dream_gate_affinity": 1}},
+      {"id": "D", "text": "潜入替身的身份，让自己成为他的影子。", "scores": {"observer_director_tendency": 2, "sacrifice_risk": 2}}
+    ]
+  },
+  {
+    "id": "q15",
+    "chapter": "替身与献祭",
+    "text": "邪恶公共意识愿意给你足以拯救同伴的力量，代价是交出一段塑造了你的痛苦记忆。你会？",
+    "options": [
+      {"id": "A", "text": "拒绝。能被拿走的痛苦仍然是我结构的一部分。", "scores": {"personal_domain_stability": 2, "sacrifice_risk": -2}},
+      {"id": "B", "text": "先确认失去那段记忆后，我还会不会做出同样的选择。", "scores": {"self_verification": 2, "rule_naming": 1}},
+      {"id": "C", "text": "接受，但在同伴那里留下那段记忆的见证。", "scores": {"sacrifice_risk": 2, "public_belief_sensitivity": 1}},
+      {"id": "D", "text": "假装接受，利用交易场景反向进入它的意识结构。", "scores": {"observer_director_tendency": 2, "dream_gate_affinity": 1}}
+    ]
+  },
+  {
+    "id": "q16",
+    "chapter": "终局抉择",
+    "text": "队友提议临时连接所有人的个人区域，以抵挡一次公共意识风暴。你最在意的是？",
+    "options": [
+      {"id": "A", "text": "每个人是否保留随时断开连接的权利。", "scores": {"personal_domain_stability": 2, "self_verification": 1}},
+      {"id": "B", "text": "连接规则能否被清楚命名、检查和撤销。", "scores": {"rule_naming": 2, "personal_domain_stability": 1}},
+      {"id": "C", "text": "大家的恐惧能否在连接中被彼此听见。", "scores": {"public_belief_sensitivity": 2, "sacrifice_risk": 1}},
+      {"id": "D", "text": "由我承担连接中枢，即使他人的意识会经过我。", "scores": {"sacrifice_risk": 2, "observer_director_tendency": 1}}
+    ]
+  },
+  {
+    "id": "q17",
+    "chapter": "终局抉择",
+    "text": "一位神形意识体因信徒的矛盾想象不断改变面貌：慈悲、审判、拯救、毁灭同时存在。你会如何接近它？",
+    "options": [
+      {"id": "A", "text": "分辨每种面貌由哪些群体信念供养。", "scores": {"public_belief_sensitivity": 2, "rule_naming": 1}},
+      {"id": "B", "text": "进入它的仪式场景，改变信徒共同观看的叙事。", "scores": {"observer_director_tendency": 2, "dream_gate_affinity": 1}},
+      {"id": "C", "text": "守住自己的信念，不接受它替我定义善恶。", "scores": {"self_verification": 2, "personal_domain_stability": 2}},
+      {"id": "D", "text": "允许它在我身上显现片刻，直接询问它想成为什么。", "scores": {"sacrifice_risk": 2, "dream_gate_affinity": 2}}
+    ]
+  },
+  {
+    "id": "q18",
+    "chapter": "终局抉择",
+    "text": "人们共同相信出的“幕后首领”已开始反向制造恐惧。要让世界停止供养它，你会选择？",
+    "options": [
+      {"id": "A", "text": "公开它依赖恐惧传播的完整机制，让未知失去外壳。", "scores": {"rule_naming": 2, "self_verification": 1}},
+      {"id": "B", "text": "进入公共区域，唤起人们在恐惧之外仍共同珍视的东西。", "scores": {"public_belief_sensitivity": 2, "dream_gate_affinity": 1}},
+      {"id": "C", "text": "让每个人取回一段被它利用的恐惧，并重新命名自己的选择。", "scores": {"self_verification": 2, "personal_domain_stability": 1}},
+      {"id": "D", "text": "扮演它期待的敌人，把终局改写成一场它无法完成的戏。", "scores": {"observer_director_tendency": 2, "sacrifice_risk": 1}}
+    ]
+  }
+]

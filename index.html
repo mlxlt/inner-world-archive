@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b14">
+  <title>里世界档案 · 个人区域测试</title>
+  <meta name="description" content="当记忆、身份与共识都能被伪造时，你如何维持自我？">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true">
+    <span class="orb orb-one"></span><span class="orb orb-two"></span><span class="grain"></span>
+  </div>
+  <header class="site-header">
+    <button class="brand" id="home-button" aria-label="回到首页">
+      <span class="brand-mark">◉</span>
+      <span>里世界档案局</span>
+    </button>
+    <div class="mode-pill" id="mode-pill"><i></i><span>正在校验入口</span></div>
+  </header>
+
+  <main id="app" aria-live="polite">
+    <section class="screen landing active" id="landing-screen">
+      <div class="eyebrow"><span></span>INNER WORLD ARCHIVE · 07</div>
+      <h1>当一切都能被伪造，<br><em>你如何证明自己？</em></h1>
+      <p class="lead">表世界由共识维持，里世界由念头构成。你的记忆、羞耻、欲望与选择，在那里形成一片只属于你的个人区域。</p>
+      <div class="world-rule">
+        <span class="rule-number">01</span>
+        <p>相信塑造区域，区域生成力量。真正的强大，不是相信一切都可能，而是在一切都可能被伪造时，仍然相信自己是谁。</p>
+      </div>
+      <div class="landing-actions">
+        <button class="primary-button" id="start-button"><span>进入我的个人区域</span><b>→</b></button>
+        <span>18 个情境 · 约 5–8 分钟</span>
+      </div>
+      <div class="landscape" aria-hidden="true">
+        <div class="dome"><i></i></div><div class="reflection"></div>
+        <span class="coordinate">31°14′N / DREAM GATE</span>
+      </div>
+    </section>
+
+    <section class="screen quiz" id="quiz-screen">
+      <div class="quiz-meta">
+        <div><span id="chapter-label">第一章</span><strong id="chapter-name">个人区域</strong></div>
+        <div class="counter"><span id="question-number">01</span><small>/ 18</small></div>
+      </div>
+      <div class="progress-track"><span id="progress-bar"></span></div>
+      <article class="question-card" id="question-card">
+        <span class="question-tag">区域情境记录</span>
+        <h2 id="question-text"></h2>
+        <div class="options" id="options"></div>
+      </article>
+      <div class="quiz-footer">
+        <button class="text-button" id="back-button">← 返回上一题</button>
+        <p>没有正确答案。选择你真正会做的事。</p>
+      </div>
+    </section>
+
+    <section class="screen generating" id="generating-screen">
+      <div class="sigil"><span></span><span></span><span></span><i>◉</i></div>
+      <div class="eyebrow"><span></span>ARCHIVE SYNCHRONIZING</div>
+      <h2>正在重建你的个人区域</h2>
+      <p id="generating-copy">校验记忆锚点与公共残响……</p>
+      <div class="scan-lines"><span></span><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="screen result" id="result-screen">
+      <div class="result-topline">
+        <div class="eyebrow"><span></span>PERSONAL DOMAIN RECORD</div>
+        <span class="file-no" id="file-number"></span>
+      </div>
+      <div class="result-hero">
+        <div>
+          <p class="result-label">你的主原型</p>
+          <h1 id="archetype-name"></h1>
+          <p class="secondary" id="secondary-name"></p>
+        </div>
+        <div class="archive-seal"><span id="seal-char">锚</span><small>ARCHIVE<br>VERIFIED</small></div>
+      </div>
+      <blockquote id="verdict"></blockquote>
+
+      <div class="result-grid">
+        <article class="panel domain-panel">
+          <span class="panel-index">01 / 个人区域</span>
+          <h2 id="domain-name"></h2>
+          <p id="domain-appearance"></p>
+          <dl>
+            <div><dt>局部规则</dt><dd id="domain-rule"></dd></div>
+            <div><dt>动摇异常</dt><dd id="domain-anomaly"></dd></div>
+          </dl>
+        </article>
+        <article class="panel chart-panel">
+          <span class="panel-index">02 / 区域结构</span>
+          <div id="radar-chart" class="radar-chart"></div>
+          <div id="score-legend" class="score-legend"></div>
+        </article>
+        <article class="panel power-panel">
+          <span class="panel-index">03 / 精神力量</span>
+          <p class="micro-label">力量来源</p>
+          <h3 id="power-source"></h3>
+          <p class="micro-label">特殊能力</p>
+          <h2 id="ability-name"></h2>
+          <p id="ability-description"></p>
+          <div class="beliefs" id="beliefs"></div>
+        </article>
+        <article class="panel risk-panel">
+          <span class="panel-index">04 / 边界记录</span>
+          <div class="risk-heading"><h2>边界开放风险</h2><b id="risk-level"></b></div>
+          <p id="risk-text"></p>
+          <p class="micro-label">你的 Access Key</p>
+          <div class="keys" id="access-keys"></div>
+          <p class="micro-label">结构盲区</p>
+          <p id="blind-spot"></p>
+        </article>
+      </div>
+
+      <article class="whisper">
+        <span>检测到危险低语</span>
+        <p id="dangerous-whisper"></p>
+      </article>
+      <article class="narrative">
+        <span class="panel-index">05 / 档案员结论</span>
+        <p id="narrative-report"></p>
+        <div class="growth"><b>成长路线</b><p id="growth-path"></p></div>
+      </article>
+      <div class="result-actions">
+        <button class="primary-button" id="restart-button"><span>重新进入里世界</span><b>↻</b></button>
+        <button class="ghost-button" id="copy-button">复制我的档案</button>
+      </div>
+      <p class="disclaimer">本测试为虚构世界观互动内容，不构成心理或医学判断。</p>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
